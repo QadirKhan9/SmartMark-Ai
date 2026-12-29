@@ -24,7 +24,12 @@ async function notifyDashboardTabs(reason: string, title?: string, url?: string)
   });
 
   try {
-    const tabs = await chrome.tabs.query({ url: "http://localhost:3000/*" });
+    const tabs = await chrome.tabs.query({
+      url: [
+        "https://smart-mark-ai.vercel.app/*",
+        "http://localhost:3000/*",
+      ],
+    });
     for (const tab of tabs) {
       if (tab.id !== undefined) {
         chrome.tabs

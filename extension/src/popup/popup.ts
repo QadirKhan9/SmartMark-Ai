@@ -6,7 +6,7 @@ import {
 } from "../services/profile";
 import { buildValidatedPayload } from "../utils/serializer";
 
-const DASHBOARD_PROFILES_URL = "http://localhost:3000/profiles";
+const DASHBOARD_PROFILES_URL = "https://smart-mark-ai.vercel.app/profiles";
 
 async function init() {
   const nameInput = document.getElementById("profile-name") as HTMLInputElement;
