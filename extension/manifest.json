@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "SmartMark AI Bookmark Importer",
+  "version": "0.1.0",
+  "description": "Export or import your current Chrome profile bookmarks into your local SmartMark AI library.",
+  "permissions": [
+    "bookmarks",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://localhost:3000/*"
+  ],
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SmartMark AI Importer"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://localhost:3000/*"
+      ],
+      "js": [
+        "dashboard-bridge.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

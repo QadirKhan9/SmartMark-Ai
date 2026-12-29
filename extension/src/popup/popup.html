@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartMark AI Importer</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <div class="logo">SM</div>
+        <div>
+          <h1>SmartMark AI</h1>
+          <p class="subtitle">Chrome Profile Importer</p>
+        </div>
+      </header>
+
+      <section class="field">
+        <label for="profile-name">Profile Display Name</label>
+        <div class="row">
+          <input id="profile-name" type="text" placeholder="e.g. Work Chrome" />
+          <button id="save-name-btn" type="button" class="btn-secondary">Save</button>
+        </div>
+        <p id="profile-id" class="meta"></p>
+      </section>
+
+      <section class="stats">
+        <div class="stat">
+          <span class="stat-label">Bookmarks</span>
+          <strong id="bookmark-count">-</strong>
+        </div>
+        <div class="stat">
+          <span class="stat-label">Folders</span>
+          <strong id="folder-count">-</strong>
+        </div>
+      </section>
+
+      <section class="actions">
+        <button id="open-dashboard-btn" type="button" class="btn-primary">
+          Open Dashboard to Import
+        </button>
+        <button id="export-json-btn" type="button" class="btn-outline">
+          Export Profile JSON
+        </button>
+      </section>
+
+      <p id="status" class="status" role="status"></p>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

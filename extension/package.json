@@ -1,0 +1,17 @@
+{
+  "name": "@smartmark/extension",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@smartmark/shared": "*"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.293",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.3"
+  }
+}

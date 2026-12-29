@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 320px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #09090b;
+  color: #fafafa;
+  font-size: 13px;
+}
+
+.container {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  background: #fafafa;
+  color: #09090b;
+  font-weight: 700;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.subtitle {
+  font-size: 11px;
+  color: #a1a1aa;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #d4d4d8;
+}
+
+.row {
+  display: flex;
+  gap: 6px;
+}
+
+input {
+  flex: 1;
+  height: 32px;
+  border-radius: 6px;
+  border: 1px solid #27272a;
+  background: #111114;
+  color: #fafafa;
+  padding: 0 10px;
+  font-size: 12px;
+}
+
+.meta {
+  font-size: 11px;
+  color: #71717a;
+  word-break: break-all;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.stat {
+  border: 1px solid #27272a;
+  background: #111114;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stat-label {
+  font-size: 11px;
+  color: #a1a1aa;
+}
+
+.stat strong {
+  font-size: 18px;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+button {
+  height: 34px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid transparent;
+  padding: 0 12px;
+}
+
+.btn-primary {
+  background: #fafafa;
+  color: #09090b;
+}
+
+.btn-secondary {
+  background: #27272a;
+  color: #fafafa;
+  height: 32px;
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: #27272a;
+  color: #fafafa;
+}
+
+.status {
+  min-height: 16px;
+  font-size: 11px;
+  color: #a1a1aa;
+}
